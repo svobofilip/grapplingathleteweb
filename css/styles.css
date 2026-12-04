@@ -360,16 +360,7 @@ body.lang-en .is-block.en { display: block; }
 .app__intro { max-width: 64ch; margin-top: 2.5rem; }
 
 /* ── Showcase: one whole screen at a time, the rest fanned behind ── */
-/* The showcase now opens the section, so it needs no gap above it. */
-.app__showcase { margin-top: 0; --phone-w: 268px; }
-
-/* The pitch moved below the screenshots and the steps; it gets the same
-   separating rule the steps use, so the three blocks read as a sequence. */
-.app__pitch {
-  margin-top: 5.5rem;
-  padding-top: 3.25rem;
-  border-top: 1px solid var(--dark-border);
-}
+.app__showcase { margin-top: 4rem; --phone-w: 268px; }
 .showcase__head { min-height: 104px; }
 .showcase__copy { max-width: 56ch; }
 .showcase__item { display: none; }
